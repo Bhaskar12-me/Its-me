@@ -1,1 +1,166 @@
-# Its-me
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bhaskar Kashyap - Personal Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: #fff;
+    }
+
+    header {
+      background-color: #00bcd4;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+    }
+
+    header p {
+      font-size: 18px;
+      color: #333;
+    }
+
+    .section {
+      max-width: 900px;
+      margin: 30px auto;
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 12px #000;
+    }
+
+    h2 {
+      color: #00ffff;
+      border-bottom: 2px solid #00ffff;
+      padding-bottom: 5px;
+    }
+
+    .photo-box {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .photo-box img {
+      width: 180px;
+      border-radius: 15px;
+      border: 4px solid #00bcd4;
+      box-shadow: 0 0 15px #00bcd4;
+      margin: 10px;
+    }
+
+    .photo-caption {
+      color: #ccc;
+      font-size: 16px;
+      margin-top: -10px;
+    }
+
+    .youtube, .links {
+      text-align: center;
+      margin-top: 25px;
+    }
+
+    .youtube a, .links a {
+      background-color: #ffcc00;
+      color: #000;
+      padding: 12px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+      transition: all 0.3s ease;
+      display: inline-block;
+      margin: 10px;
+    }
+
+    .youtube a:hover, .links a:hover {
+      background-color: #fff;
+      color: #333;
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    footer {
+      background-color: #000;
+      text-align: center;
+      padding: 15px;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 28px; }
+      .photo-box img { width: 130px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bhaskar Kashyap</h1>
+    <p>Student | Web Developer | YouTuber</p>
+  </header>
+
+  <div class="section">
+    <h2>About Me</h2>
+    <div class="photo-box">
+      <img src="/images/bk.jpg" alt="Bhaskar Kashyap">
+      <div class="photo-caption">Bhaskar Kashyap</div>
+    </div>
+    <p>Hello! I am Bhaskar Kashyap from Baktauri Kheda, Dayalpur. I love making websites, learning web development, and sharing knowledge through videos. My journey started from a small village with big dreams. I'm passionate about learning and enjoy working with HTML, CSS, and creating cool websites!</p>
+    <p>I also love technology, photography, and exploring new skills every day. I believe hard work and dedication can change everything.</p>
+  </div>
+
+  <div class="section">
+    <h2>My Family</h2>
+    <div class="photo-box">
+      <img src="/images/mk.jpg" alt="My family">
+      <div class="photo-caption">My Family</div>
+    </div>
+    <p>My father, Mr. Ramkumar Kashyap, is a very supportive and kind person. He always motivates me to study hard and follow my dreams.</p>
+    <p>My mother, Mrs. Niranjana Kashyap, takes care of our home and always encourages me to do well in life.</p>
+  </div>
+
+  <div class="section">
+    <h2>My Skills</h2>
+    <ul>
+      <li>✔ HTML Website Creation</li>
+      <li>✔ CSS Styling</li>
+      <li>✔ Using YouTube for Learning</li>
+      <li>✔ Editing and Uploading Videos</li>
+      <li>✔ Speaking and Presentation</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>My Education</h2>
+    <p>I am currently studying in Class 8. I enjoy Science, Computer, and Social Studies. My goal is to become a software engineer and a successful content creator.</p>
+  </div>
+
+  <div class="section youtube">
+    <h2>🎥 My YouTube Channel</h2>
+    <a href="https://www.youtube.com/@bhaskar_kashyap-m9q" target="_blank">Visit My Channel</a>
+    <p>I upload videos to help others learn and grow. Please support me by subscribing!</p>
+  </div>
+
+  <div class="section links">
+    <h2>🌐 My Website</h2>
+    <a href="http://localhost:7700/solar%20system.html" target="_blank">bhaskarkashyap.web.app</a>
+    
+  </div>
+
+  <footer>
+    © 2025 Bhaskar Kashyap
+  </footer>
+<marquee behavior="" direction="">BHASKAR, RAMKUMAR KASHYAP,MADHAVI KASHYAP, Niranjana KASHYAP</marquee>
+</body>
+</html>
